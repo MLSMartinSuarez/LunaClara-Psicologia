@@ -1,0 +1,28 @@
+.main-container {
+  min-height: 100vh;
+  opacity: 0;
+  transform: translateY(25px);
+  transition: all 0.7s ease-out;
+}
+
+.main-container.fade-in {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.content {
+  width: 100%;
+  animation: slideUp 0.8s ease-out 0.2s both;
+  padding-top: 95px;
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(35px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
