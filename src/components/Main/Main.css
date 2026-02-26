@@ -13,7 +13,6 @@
 .content {
   width: 100%;
   animation: slideUp 0.8s ease-out 0.2s both;
-  padding-top: 95px;
 }
 
 @keyframes slideUp {

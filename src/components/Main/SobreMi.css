@@ -1,33 +1,156 @@
 .sobre-mi-section {
-  min-height: 100vh;
-  padding: 100px 0 2rem 0; /* Padding top para el header fijo */
+  height: 100vh;
   background: linear-gradient(135deg, #e2e8f0 0%, #cbd5e1 100%);
-  scroll-margin-top: 80px; /* Para el scroll suave */
+  scroll-margin-top: 80px;
 }
 
 .sobre-mi-content {
-  max-width: 1200px;
+  max-width: 1300px;
   margin: 0 auto;
   padding: 0 2rem;
   display: flex;
-  flex-direction: column;
   justify-content: center;
-  min-height: 80vh;
+  align-items: center;
+  height: calc(100% - 80px);
+  margin-top: 80px;
+  box-sizing: border-box;
 }
 
-.sobre-mi-content h2 {
-  font-family: 'Georgia', 'Times New Roman', serif;
-  font-size: 2.5rem;
+.about-container {
+  width: 100%;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.section-header h2 {
+  font-family: "Georgia", "Times New Roman", serif;
+  font-size: 2.8rem;
   color: #1e3a8a;
-  text-align: center;
   margin-bottom: 1rem;
+  font-weight: 400;
 }
 
-.sobre-mi-content p {
+.intro-text {
+  font-size: 1.2rem;
+  color: #475569;
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+.credentials-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  margin-top: 2rem;
+}
+
+.credentials-card,
+.specialties-card {
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 20px;
+  padding: 2.5rem;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.credentials-card:hover,
+.specialties-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.12);
+}
+
+.credentials-card h3,
+.specialties-card h3 {
+  font-family: "Georgia", "Times New Roman", serif;
+  font-size: 1.8rem;
+  color: #1e3a8a;
+  margin-bottom: 1.5rem;
+  font-weight: 500;
+}
+
+.credentials-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.credential-item {
+  display: flex;
+  flex-direction: column;
+  padding: 1rem;
+  background: rgba(30, 58, 138, 0.05);
+  border-radius: 12px;
+  border-left: 4px solid #3b82f6;
+  transition: all 0.25s ease;
+  cursor: pointer;
+}
+
+.credential-item:hover {
+  background: rgba(30, 58, 138, 0.1);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(30, 58, 138, 0.15);
+}
+
+.credential-title {
+  font-weight: 600;
+  color: #1e3a8a;
   font-size: 1.1rem;
+  margin-bottom: 0.3rem;
+}
+
+.credential-detail {
   color: #64748b;
+  font-size: 0.9rem;
+  font-style: italic;
+}
+
+.specialties-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+.specialty-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
   text-align: center;
-  font-weight: 300;
+  padding: 1.5rem;
+  background: rgba(30, 58, 138, 0.05);
+  border-radius: 15px;
+  transition: background 0.25s ease;
+}
+
+.specialty-item:hover {
+  background: rgba(30, 58, 138, 0.1);
+}
+
+.specialty-icon {
+  font-size: 2.5rem;
+  margin-bottom: 0.8rem;
+}
+
+.specialty-item span {
+  font-weight: 500;
+  color: #1e3a8a;
+  font-size: 1rem;
+}
+
+@media (max-width: 968px) {
+  .credentials-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  
+  .section-header h2 {
+    font-size: 2.4rem;
+  }
 }
 
 @media (max-width: 768px) {
@@ -35,7 +158,21 @@
     padding: 0 1rem;
   }
   
-  .sobre-mi-content h2 {
+  .credentials-card,
+  .specialties-card {
+    padding: 2rem;
+  }
+  
+  .specialties-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  
+  .section-header h2 {
     font-size: 2rem;
+  }
+  
+  .intro-text {
+    font-size: 1rem;
   }
 }
